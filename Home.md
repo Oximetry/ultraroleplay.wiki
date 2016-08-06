@@ -7,7 +7,6 @@ I have contacted Scriptfodder and there will be consequences for his actions.
 
 I'd like his server sued if he doesn't remove the leaked scripts in the next 24 hours.
 Baris: http://prntscr.com/c2ihao
-Baris: http://prntscr.com/c2ihgp
 Baris: William Wilson has joined the conversation
 01:27
 Avery Johnson has joined the conversation
